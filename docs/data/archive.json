@@ -1,11 +1,74 @@
 {
   "meta": {
-    "generated_at": "2026-10-26T01:35:43.053461+00:00",
+    "generated_at": "2026-11-02T01:53:05.227425+00:00",
     "collection_mode": "apify",
     "description": "Historical searchable Lens Social Radar case library",
-    "count": 83
+    "count": 84
   },
   "posts": [
+    {
+      "platform": "instagram",
+      "url": "https://www.instagram.com/p/DfFwH23xVMw/",
+      "mobile_url": null,
+      "embed_url": null,
+      "video_id": "4018829888684643120",
+      "author": "hapakristin",
+      "caption": "Join us at Hapa Kristin Melrose for a special @vtcosmetics_global event from October 28–30!! ⭐️💚\n\nCome shop your VT favorites, discover new skincare essentials, and take home exclusive gifts while supplies last!\n\nSee you all there!\nRSVP link in bio💚\n\n#hapakristin #hapakristinmelrose #vtcosmetics #skincare",
+      "posted_at": "2026-10-29T19:25:28.000Z",
+      "views": 2226,
+      "likes": 3,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "followers": 0,
+      "thumbnail": "media/instagram-301cf9bac61ab52227.jpg",
+      "local_video": "https://scontent-cgk2-2.cdninstagram.com/o1/v/t2/f2/m86/AQNG6YGCX1cYiR1_zr3H0PzXbcRBEgL1kRQr2MMW3xNkw7dcUL6uDCYsLKNJY1D7L1VioRbtyaPKoJqLPfTai8cC7VsITO_EilRK6NM.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-cgk2-2.cdninstagram.com&_nc_ohc=im8gevU4fW4Q7kNvwH-Ujqp&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjAyMjYyOTg4OTEyMzU4MCwiYXNzZXRfYWdlX2RheXMiOjMsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjozMCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=938ec4b882846365&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC82Qjc0QURENjM5MDI0NkFFOUMxQUZFRTU1MDY2QTIzN192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0JCNDJGODRFMjUwODQyQTc5NjAxQTM3NUZGNTQ0QzNFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwKIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRUAACb4k-2Ax-SXBxUCKAJDMywXQD5dsi0OVgQYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=9xlu-nVlRLjEslxyiGGXhA&_nc_ss=7b980&_nc_zt=28&oh=00_AQSwIDUKqwcsa-Nn6Db7aW1DUgu4KIARUCevIjaw3RlfOA&oe=6AE9CFE2",
+      "access_mode": null,
+      "content_type": "Video",
+      "hashtags": [
+        "hapakristin",
+        "hapakristinmelrose",
+        "vtcosmetics",
+        "skincare"
+      ],
+      "search_tags": [],
+      "visual_tags": [],
+      "shooting_tags": [],
+      "editing_tags": [],
+      "hook_tags": [],
+      "metric_availability": {
+        "views": true,
+        "likes": true,
+        "comments": true,
+        "shares": true,
+        "saves": true,
+        "followers": true
+      },
+      "brand": "Hapa Kristin",
+      "region": "Southeast Asia",
+      "relevance_score": 50.0,
+      "media_notes": "",
+      "data_confidence": 100.0,
+      "ranking_eligible": true,
+      "ranking_reason": "",
+      "engagement_weighted": 3.0,
+      "engagement_rate": 0.135,
+      "heat_score": 50.0,
+      "score": 50.0,
+      "score_breakdown": {
+        "reach": 50.0,
+        "engagement": 50.0,
+        "share_save": 50.0,
+        "velocity": 50.0
+      },
+      "creative_score": null,
+      "rank": 1,
+      "platform_rank": 1,
+      "thumbnail_source_url": "https://scontent-cgk2-2.cdninstagram.com/v/t51.82787-15/877401366_2022630565790179_6388641998172553765_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=100&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=HPnA1vjrE64Q7kNvwGLRWjY&_nc_oc=AdpSCzUupJHPV7Ko8kVmMzipAl4zUw2XYeIk9UCKxG59_UmAiKLpLyo33lI2Cm-xLvE&_nc_zt=23&_nc_ht=scontent-cgk2-2.cdninstagram.com&_nc_gid=9xlu-nVlRLjEslxyiGGXhA&_nc_ss=7b980&oh=00_AQQBmgDjFDBjy7Uld99ofHhDM1WbQ7JduMNDmLWrF5qpxg&oe=6AEDBD02",
+      "archive_id": "ca2ede05ad983699a7a2",
+      "week_start": "2026-10-27",
+      "week_end": "2026-11-01"
+    },
     {
       "platform": "instagram",
       "url": "https://www.instagram.com/p/De0yH1slHmY/",
